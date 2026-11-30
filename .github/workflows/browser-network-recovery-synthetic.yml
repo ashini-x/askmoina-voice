@@ -19,7 +19,7 @@ jobs:
           node-version: 22
       - name: Install application and browser dependencies
         run: |
-          npm install --no-audit --no-fund --legacy-peer-deps
+          npm ci --no-audit --no-fund --legacy-peer-deps
           npm install --no-save --package-lock=false playwright@1.56.1
           npx playwright install --with-deps chromium
       - name: Create synthetic authenticated account
